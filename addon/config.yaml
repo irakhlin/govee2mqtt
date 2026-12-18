@@ -2,7 +2,7 @@ name: Govee to MQTT Bridge (Local Hexa)
 version: "2026.11.26-local-hexa"
 slug: govee2mqtt_local_hexa
 description: Control Govee Devices
-url: https://github.com/pixelowaty/govee2mqtt
+url: https://github.com/irakhlin/govee2mqtt
 arch:
   - amd64
   - aarch64
