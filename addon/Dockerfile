@@ -1,6 +1,6 @@
 ARG BUILD_FROM
 FROM rust:1-bookworm AS builder
-RUN git clone --branch feat/local-hexa-segments --depth 1 https://github.com/pixelowaty/govee2mqtt.git /src
+RUN git clone --branch feat/local-hexa-segments --depth 1 https://github.com/irakhlin/govee2mqtt.git /src
 WORKDIR /src
 RUN cargo build --release
 
