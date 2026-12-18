@@ -1,6 +1,7 @@
 name: Container Build
 
 on:
+  workflow_dispatch:
   pull_request:
     branches:
       - main
@@ -21,7 +22,7 @@ on:
       - ".dockerignore"
 
 env:
-  IMAGE: ghcr.io/wez/govee2mqtt
+  IMAGE: ghcr.io/irakhlin/govee2mqtt
 
 jobs:
   build:
@@ -171,7 +172,6 @@ jobs:
           args: |
             --amd64 \
             --aarch64 \
-            --cosign \
             --target /data/addon
 
   test-addon:
@@ -210,5 +210,4 @@ jobs:
             --test \
             --amd64 \
             --aarch64 \
-            --cosign \
             --target /data/addon
